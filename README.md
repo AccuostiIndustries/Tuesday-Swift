@@ -37,13 +37,12 @@ Tuesday is flexible and allows developers to bring their own vocabularies and us
 {
     "merges":
     [
-        [32, 97, 256],
-        [29, 42, 257],
-        ...
+    [32, 97, 256],
     ],
-    
     "specials": 
-    
+    {
+    "50256": "<|endoftext|>"
+    }
 }
 ```
 
