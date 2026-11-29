@@ -1,7 +1,7 @@
 # Tuesday
 Tuesday. Coming in Swift.
 
-**Tuesday is designed around performance, simplicity, and adaptability. **
+**Tuesday is designed around performance, simplicity, and adaptability.**
 With the Swift release of Tuesday, you can now take advantage of all of its benefits in your Xcode projects while forgetting it's even there. 
 
 ```
