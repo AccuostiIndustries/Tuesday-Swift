@@ -1,5 +1,4 @@
 # Tuesday
-Tuesday. Coming in Swift.
 
 **Tuesday is designed around performance, simplicity, and adaptability.**
 
