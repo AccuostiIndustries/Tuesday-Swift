@@ -24,9 +24,7 @@ Using Tuesday is just as simple.
 inputText = "Tuesday is great!"
 
 encoded = tokenizer.encode(inputText, tokenizer.merges, tokenizer.specials) // Returns [84, 11046, 338, 750, 33]
-
 decoded = tokenizer.decode(encoded, tokenizer.vocab, tokenizer.specials)
-
 print(decoded) // Prints "Tuesday is great!"
 ```
 
