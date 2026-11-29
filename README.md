@@ -4,9 +4,9 @@ Tuesday. Coming in Swift.
 **Tuesday is designed around performance, simplicity, and adaptability.**
 With the Swift release of Tuesday, you can now take advantage of all of its benefits in your Xcode projects while forgetting it's even there. 
 
-'''
+```
 Looking for Tuesday in [Python](https://github.com/AccuostiIndustries/Tuesday)?
-'''
+```
 
 ### Installation
 Simply add a new package dependency in your desired Xcode project and paste the following link into the search field.
