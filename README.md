@@ -34,16 +34,7 @@ print(decoded) // Prints "Tuesday is great!"
 Tuesday is flexible and allows developers to bring their own vocabularies and use them seamlessly. In order to achieve this, Tuesday accepts the following JSON format.
 
 ```json
-{
-    "merges":
-    [
-    [32, 97, 256],
-    ],
-    "specials": 
-    {
-    "50256": "<|endoftext|>"
-    }
-}
+{"merges": [[32, 97, 256], [58, 95, 257]], "specials": {"50256": "<|endoftext|>", "50257": "<|pad|>"}, "vocab": {"0": [0], "1": [1]}}
 ```
 
 
