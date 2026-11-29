@@ -2,7 +2,7 @@
 
 **Tuesday is designed around performance, simplicity, and adaptability.**
 
-With the Swift release of Tuesday, you can now take advantage of all of its benefits in your Xcode projects while forgetting it's even there. 
+With Tuesday in Swift, you can now take advantage of all of its benefits in your Xcode projects and forget it's even there. 
 
 > Looking for Tuesday in [Python](https://github.com/AccuostiIndustries/Tuesday)?
 
@@ -25,6 +25,7 @@ inputText = "Tuesday is great!"
 
 encoded = tokenizer.encode(inputText, tokenizer.merges, tokenizer.specials) // Returns [84, 11046, 338, 750, 33]
 decoded = tokenizer.decode(encoded, tokenizer.vocab, tokenizer.specials)
+
 print(decoded) // Prints "Tuesday is great!"
 ```
 
